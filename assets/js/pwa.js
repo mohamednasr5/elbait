@@ -11,8 +11,10 @@
   // Register Service Worker
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
+      const isSubdir = window.location.pathname.includes('/en/');
+      const swUrl = isSubdir ? '../sw.js' : './sw.js';
       navigator.serviceWorker
-        .register('./sw.js')
+        .register(swUrl)
         .then((reg) => {
           console.log('[PWA] Service Worker registered with scope:', reg.scope);
         })
@@ -26,16 +28,18 @@
   window.addEventListener('beforeinstallprompt', (e) => {
     e.preventDefault();
     deferredPrompt = e;
+    console.log('[PWA] beforeinstallprompt event captured');
 
     if (pwaInstallBtn) {
       pwaInstallBtn.style.display = 'inline-flex';
     }
 
-    // Show friendly toast after 4 seconds on mobile
+    // Show friendly toast after 3 seconds if not dismissed
     if (pwaToast && !sessionStorage.getItem('pwa_dismissed')) {
       setTimeout(() => {
+        pwaToast.style.display = 'flex';
         pwaToast.classList.add('is-visible');
-      }, 4000);
+      }, 3000);
     }
   });
 
@@ -49,7 +53,10 @@
       }
       deferredPrompt = null;
       if (pwaInstallBtn) pwaInstallBtn.style.display = 'none';
-      if (pwaToast) pwaToast.classList.remove('is-visible');
+      if (pwaToast) {
+        pwaToast.style.display = 'none';
+        pwaToast.classList.remove('is-visible');
+      }
     });
   }
 
@@ -63,7 +70,10 @@
 
   if (pwaToastDismiss) {
     pwaToastDismiss.addEventListener('click', () => {
-      if (pwaToast) pwaToast.classList.remove('is-visible');
+      if (pwaToast) {
+        pwaToast.style.display = 'none';
+        pwaToast.classList.remove('is-visible');
+      }
       sessionStorage.setItem('pwa_dismissed', 'true');
     });
   }
@@ -71,7 +81,10 @@
   window.addEventListener('appinstalled', () => {
     console.log('[PWA] Application installed successfully');
     if (pwaInstallBtn) pwaInstallBtn.style.display = 'none';
-    if (pwaToast) pwaToast.classList.remove('is-visible');
+    if (pwaToast) {
+      pwaToast.style.display = 'none';
+      pwaToast.classList.remove('is-visible');
+    }
   });
 
   // Offline / Online Status Detection
