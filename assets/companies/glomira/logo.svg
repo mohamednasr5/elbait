@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <linearGradient id="gloG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8E44AD"/>
+      <stop offset="100%" stop-color="#BB8FCE"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="90" height="90" rx="16" fill="#1d0c24" stroke="#BB8FCE" stroke-width="2"/>
+  <circle cx="50" cy="50" r="30" fill="url(#gloG)"/>
+  <text x="50" y="58" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="24" fill="#ffffff" text-anchor="middle">GL</text>
+  <text x="110" y="48" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="21" fill="#ffffff">GL MIRA (GLOMIRA)</text>
+  <text x="110" y="74" font-family="'Cairo', sans-serif" font-weight="700" font-size="14" fill="#BB8FCE">Block Board HG &amp; SM</text>
+</svg>

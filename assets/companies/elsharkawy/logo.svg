@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <linearGradient id="goldK" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#AA771C"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="90" height="90" rx="16" fill="#0b2542" stroke="url(#goldK)" stroke-width="2"/>
+  <path d="M 25 30 L 50 20 L 75 30 L 75 65 L 50 80 L 25 65 Z" fill="none" stroke="url(#goldK)" stroke-width="2.5"/>
+  <text x="50" y="58" font-family="'Cairo', sans-serif" font-weight="900" font-size="24" fill="#ffffff" text-anchor="middle">K</text>
+  <text x="110" y="48" font-family="'Cairo', sans-serif" font-weight="900" font-size="20" fill="#ffffff">KING ELSHARKAWY</text>
+  <text x="110" y="74" font-family="'Cairo', sans-serif" font-weight="700" font-size="15" fill="#D4AF37">&#1603;&#1610;&#1606;&#1580; &#1575;&#1604;&#1584;&#1585;&#1602;&#1575;&#1608;&#1610; &#8212; &#1575;&#1604;&#1605;&#1606;&#1584;&#1608;&#1585;&#1578;</text>
+</svg>

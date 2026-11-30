@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <linearGradient id="lumG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D5A27"/>
+      <stop offset="100%" stop-color="#558B2F"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="90" height="90" rx="16" fill="#0b2214" stroke="#558B2F" stroke-width="2"/>
+  <path d="M 50 20 L 72 40 L 50 60 L 28 40 Z" fill="url(#lumG)"/>
+  <text x="50" y="50" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="22" fill="#ffffff" text-anchor="middle">LJ</text>
+  <text x="110" y="48" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="22" fill="#ffffff" letter-spacing="1.5">LUMBER J</text>
+  <text x="110" y="74" font-family="'Cairo', sans-serif" font-weight="700" font-size="14" fill="#81C784">&#1604;&#1575;&#1605;&#1576;&#1585;&#1580; &#8212; PET &amp; HPL</text>
+</svg>

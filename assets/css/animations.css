@@ -1,0 +1,209 @@
+/* ==========================================================================
+   البيت الإيطالي (Italian House) - Animations & Visual FX Stylesheet
+   Luxury Micro-interactions, CAD Blueprint, Door reveals, and Seals
+   ========================================================================== */
+
+/* Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseGold {
+  0% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+  70% { box-shadow: 0 0 0 14px rgba(212, 175, 55, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+@keyframes sealShine {
+  0% { transform: translateX(-100%) rotate(45deg); }
+  25%, 100% { transform: translateX(200%) rotate(45deg); }
+}
+
+@keyframes scanLine {
+  0% { top: 0%; opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { top: 100%; opacity: 0; }
+}
+
+@keyframes dashDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Door FX for Slide 1 */
+.fx-doors {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.fx-door {
+  flex: 1;
+  height: 100%;
+  background: radial-gradient(circle at center, rgba(6, 26, 46, 0.95), rgba(3, 15, 28, 0.98));
+  position: relative;
+  transition: transform 1.2s cubic-bezier(0.77, 0, 0.175, 1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-left: 1px solid rgba(212, 175, 55, 0.2);
+  border-right: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.fx-door--left {
+  transform-origin: right center;
+}
+
+.fx-door--right {
+  transform-origin: left center;
+}
+
+.story-slide.active .fx-door--left {
+  transform: translateX(-101%);
+}
+
+.story-slide.active .fx-door--right {
+  transform: translateX(101%);
+}
+
+.fx-door-handle {
+  width: 8px;
+  height: 80px;
+  background: var(--gold-gradient);
+  border-radius: 4px;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.5);
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.fx-door--left .fx-door-handle {
+  right: 25px;
+}
+
+.fx-door--right .fx-door-handle {
+  left: 25px;
+}
+
+.fx-emboss {
+  width: 140px;
+  opacity: 0.15;
+  filter: drop-shadow(0 0 8px #d4af37);
+}
+
+/* CAD Blueprint Animation for Slide 2 */
+.fx-blueprint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 4;
+}
+
+.bp-sheet {
+  width: 90%;
+  max-width: 550px;
+  background: rgba(6, 26, 46, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(143, 176, 214, 0.4);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  position: relative;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+}
+
+.bp-scan-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #8fb0d6, #ffffff, #8fb0d6, transparent);
+  box-shadow: 0 0 12px #8fb0d6;
+  animation: scanLine 3.5s ease-in-out infinite;
+}
+
+.bp-svg {
+  width: 100%;
+  height: auto;
+}
+
+.bp-ln {
+  stroke: #8fb0d6;
+  stroke-width: 1.5;
+  fill: none;
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+}
+
+.story-slide.active .bp-ln {
+  animation: dashDraw 2.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.bp-dim {
+  font-family: monospace;
+  font-size: 11px;
+  fill: var(--gold-primary);
+  font-weight: bold;
+}
+
+/* Seal FX for Slide 5 */
+.fx-seal-wrap {
+  position: absolute;
+  top: 25%;
+  right: 50%;
+  transform: translateX(50%);
+  z-index: 5;
+  pointer-events: none;
+}
+
+.seal-cert-card {
+  width: 320px;
+  background: rgba(10, 37, 64, 0.95);
+  border: 2px solid var(--gold-primary);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.seal-cert-shine {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.2),
+    rgba(212, 175, 55, 0.3),
+    transparent
+  );
+  animation: sealShine 4s infinite;
+}
+
+/* Scroll Reveal Elements */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.is-inview {
+  opacity: 1;
+  transform: translateY(0);
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Arabic Homepage (Official Canonical) -->
+  <url>
+    <loc>https://elbeit-elitaly.com/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elbeit-elitaly.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elbeit-elitaly.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elbeit-elitaly.com/" />
+    <image:image>
+      <image:loc>https://elbeit-elitaly.com/images/og-image.jpg</image:loc>
+      <image:title>البيت الإيطالي لأعمال المطابخ والدريسينج</image:title>
+      <image:caption>البيت الإيطالي - تصميم وتنفيذ المطابخ والدريسينج بأعلى معايير الجودة والفخامة</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://elbeit-elitaly.com/site/brand/italian-logo-full.png</image:loc>
+      <image:title>البيت الإيطالي للمطابخ والدريسينج</image:title>
+      <image:caption>البيت الإيطالي — أرقى تصميم وتصنيع المطابخ والدريسنج روم والرخام وUPVC في المنزلة والدقهلية</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://elbeit-elitaly.com/storage/site-media/2026/09/339765f3812d639f8d74.1440.webp</image:loc>
+      <image:title>مطابخ ودريسينج البيت الإيطالي</image:title>
+    </image:image>
+  </url>
+
+  <!-- English Version -->
+  <url>
+    <loc>https://elbeit-elitaly.com/en/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://elbeit-elitaly.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://elbeit-elitaly.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elbeit-elitaly.com/" />
+    <image:image>
+      <image:loc>https://elbeit-elitaly.com/images/og-image.jpg</image:loc>
+      <image:title>Italian House - Custom Kitchens &amp; Dressing Rooms</image:title>
+      <image:caption>Italian House — Luxury custom kitchens, walk-in dressing rooms, marble, and UPVC in Egypt</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://elbeit-elitaly.com/site/brand/italian-logo-full.png</image:loc>
+      <image:title>El Beit El Italy - Luxury Kitchens &amp; Dressing Rooms</image:title>
+      <image:caption>Italian House — Luxury custom kitchens, walk-in dressing rooms, marble, and UPVC in Dakahlia</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

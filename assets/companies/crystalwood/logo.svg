@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <linearGradient id="crysG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16A085"/>
+      <stop offset="100%" stop-color="#1ABC9C"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="90" height="90" rx="16" fill="#08221c" stroke="#1ABC9C" stroke-width="2"/>
+  <polygon points="50,20 75,45 50,75 25,45" fill="url(#crysG)"/>
+  <text x="50" y="54" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="20" fill="#ffffff" text-anchor="middle">CW</text>
+  <text x="110" y="48" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="21" fill="#ffffff">CRYSTAL WOOD</text>
+  <text x="110" y="74" font-family="'Cairo', sans-serif" font-weight="700" font-size="14" fill="#1ABC9C">&#1603;&#1585;&#1610;&#1587;&#1578;&#1575;&#1604; &#1608;&#1608;&#1583;</text>
+</svg>

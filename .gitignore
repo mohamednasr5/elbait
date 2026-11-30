@@ -1,0 +1,13 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & Logs
+.vscode/
+.idea/
+*.log
+
+# Python cache (if any scripts run)
+__pycache__/
+*.py[cod]

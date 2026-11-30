@@ -1,0 +1,38 @@
+# robots.txt for https://elbeit-elitaly.com/
+# Optimized for Search Engines (Google, Bing, Yahoo) and AI Search Crawlers (ChatGPT, Gemini, Perplexity, Claude, Apple)
+
+User-agent: *
+Allow: /
+Disallow: /scratch/
+Disallow: /brain/
+
+# AI Search Crawlers (Allow & Prioritize)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: AnthropicAI
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# Sitemap Location
+Sitemap: https://elbeit-elitaly.com/sitemap.xml

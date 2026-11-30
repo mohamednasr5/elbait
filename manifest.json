@@ -1,0 +1,59 @@
+{
+  "name": "البيت الإيطالي للمطابخ والديكور",
+  "short_name": "البيت الإيطالي",
+  "description": "البيت الإيطالي — أرقى تصميمات وتصنيع المطابخ والدريسنج روم والرخام ووحدات الخشب وأبواب وشبابيك UPVC والألوميتال. المعرض: الطريق الزراعي - قرية الأحمدية - المنزلة - دقهلية. مهندس أحمد النجار 01066997195.",
+  "id": "https://elbeit-elitaly.com/",
+  "start_url": "https://elbeit-elitaly.com/",
+  "scope": "https://elbeit-elitaly.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#061a2e",
+  "theme_color": "#061a2e",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "site/brand/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "احجز معاينة",
+      "short_name": "معاينة",
+      "description": "حجز موعد معاينة ورفع مقاسات فوري مع مهندس أحمد النجار",
+      "url": "./index.html#contact",
+      "icons": [
+        {
+          "src": "site/brand/icon-180.png",
+          "sizes": "180x180"
+        }
+      ]
+    },
+    {
+      "name": "الخامات",
+      "short_name": "الخامات",
+      "description": "استكشف مروحة الخامات الفاخرة",
+      "url": "./index.html#materials",
+      "icons": [
+        {
+          "src": "site/brand/icon-180.png",
+          "sizes": "180x180"
+        }
+      ]
+    }
+  ]
+}

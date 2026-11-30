@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="300" height="100">
+  <defs>
+    <linearGradient id="euroG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2980B9"/>
+      <stop offset="100%" stop-color="#5DADE2"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="90" height="90" rx="16" fill="#091b29" stroke="#5DADE2" stroke-width="2"/>
+  <rect x="25" y="25" width="50" height="50" rx="10" fill="url(#euroG)"/>
+  <text x="50" y="57" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="22" fill="#ffffff" text-anchor="middle">ET</text>
+  <text x="110" y="48" font-family="'Segoe UI', sans-serif" font-weight="900" font-size="21" fill="#ffffff">EURO TOUCH</text>
+  <text x="110" y="74" font-family="'Cairo', sans-serif" font-weight="700" font-size="14" fill="#5DADE2">&#1610;&#1608;&#1585;&#1608; &#1578;&#1575;&#1578;&#1584; &#8212; &#1604;&#1575;&#1605;&#1610;&#1606;&#1610;&#1578;</text>
+</svg>
